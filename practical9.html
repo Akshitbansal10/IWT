@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Fundamentals Lab - Your Name (Group)</title>
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal Stylesheet -->
+  <style>
+    .section-heading {
+      color: #0f5132;
+      border-bottom: 2px solid #0f5132;
+      padding-bottom: 4px;
+      margin-bottom: 12px;
+    }
+
+    h4, h5 {
+      color: #222;
+      margin: 0;
+    }
+
+    .selector-list code {
+      background-color: #d1e7dd;
+      color: #0a3622;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    a[target="_blank"] {
+      color: #c92a2a;
+      font-weight: bold;
+    }
+
+    a:hover {
+      color: #0f5132;
+      text-decoration: underline wavy;
+    }
+
+    .dropcap-text::first-letter {
+      font-size: 1.9em;
+      font-weight: bold;
+      color: #0f5132;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="page-banner">
+    <h1>CSS Properties &amp; Selectors</h1>
+    <p class="subtitle">External, Internal &amp; Inline CSS | Akshit Bansal | Roll No: 2610990746 | Group: G-15</p>
+  </header>
+
+  <main class="container">
+    <!-- Section 1 -->
+    <section class="card-section">
+      <h2 class="section-heading">1. Methods of Applying CSS</h2>
+      <div class="row">
+        <p class="box half dropcap-text">
+          <strong>External &amp; Internal CSS:</strong> The page layout, cards, and spacing are loaded from <code>style.css</code>, whereas headings, hover states, and this drop-cap letter are defined inside the <code>&lt;style&gt;</code> block.
+        </p>
+        <p class="box half" style="background-color: #e7f5ff; color: #1864ab; border-left: 5px solid #1c7ed6;">
+          <strong>Inline CSS:</strong> Written directly inside an element's <code>style</code> attribute. Inline declarations hold highest specificity and override internal or external rules.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="card-section selector-list">
+      <h2 class="section-heading">2. Types of CSS Selectors</h2>
+      <div class="row">
+        <p class="box quarter"><code>p</code> &mdash; Type / Element</p>
+        <p class="box quarter"><code>.dropcap-text</code> &mdash; Class</p>
+        <p class="box quarter"><code>#highlight-id</code> &mdash; ID</p>
+        <p class="box quarter"><code>h4, h5</code> &mdash; Grouping</p>
+        <p class="box quarter"><code>.selector-list code</code> &mdash; Descendant</p>
+        <p class="box quarter"><code>a[target]</code> &mdash; Attribute</p>
+        <p class="box quarter"><code>a:hover</code> &mdash; Pseudo-class</p>
+        <p class="box quarter"><code>::first-letter</code> &mdash; Pseudo-element</p>
+        <p class="box half" id="highlight-id">ID Selector (#highlight-id): Overrides standard box styling with bold indigo text.</p>
+        <p class="box half">Attribute &amp; Pseudo-class: Move cursor over <a href="https://www.w3.org/Style/CSS/" target="_blank">W3C CSS Standard</a> to test the hover rule.</p>
+      </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="card-section">
+      <h2 class="section-heading">3. Color Representation in CSS</h2>
+      <div class="row">
+        <div class="box quarter swatch" style="background: teal;">Keyword: teal</div>
+        <div class="box quarter swatch" style="background: #6a1b9a;">6-Digit HEX: #6a1b9a</div>
+        <div class="box quarter swatch" style="background: #d84;">3-Digit HEX: #d84</div>
+        <div class="box quarter swatch" style="background: rgb(21, 101, 192);">RGB: rgb(21, 101, 192)</div>
+        <div class="box quarter swatch" style="background: rgba(21, 101, 192, 0.3); color: #111;">RGBA: 30% alpha</div>
+        <div class="box quarter swatch" style="background: hsl(145, 63%, 32%);">HSL: hsl(145, 63%, 32%)</div>
+        <div class="box quarter swatch" style="background: hsla(145, 63%, 32%, 0.28); color: #111;">HSLA: 28% alpha</div>
+        <div class="box quarter swatch" style="background: #ffffff; color: #0f5132; border: 2px solid #0f5132;">Foreground &amp; Border</div>
+      </div>
+    </section>
+
+    <!-- Section 4 -->
+    <section class="card-section">
+      <h2 class="section-heading">4. CSS Length &amp; Measurement Units</h2>
+      <div class="row">
+        <div class="box quarter"><span><code>px</code> &mdash; Pixels: 110px</span><div class="meter"><div class="fill" style="width: 110px;"></div></div></div>
+        <div class="box quarter"><span><code>%</code> &mdash; Percentage: 70%</span><div class="meter"><div class="fill" style="width: 70%;"></div></div></div>
+        <div class="box quarter"><span><code>em</code> &mdash; Relative em: 7.5em</span><div class="meter"><div class="fill" style="width: 7.5em;"></div></div></div>
+        <div class="box quarter"><span><code>rem</code> &mdash; Root rem: 7.5rem</span><div class="meter"><div class="fill" style="width: 7.5rem;"></div></div></div>
+        <div class="box quarter"><span><code>vw</code> &mdash; Viewport: 11vw</span><div class="meter"><div class="fill" style="width: 11vw;"></div></div></div>
+        <div class="box quarter"><span><code>cm</code> &mdash; Centimeters: 3.2cm</span><div class="meter"><div class="fill" style="width: 3.2cm;"></div></div></div>
+        <div class="box quarter"><span><code>mm</code> &mdash; Millimeters: 32mm</span><div class="meter"><div class="fill" style="width: 32mm;"></div></div></div>
+        <div class="box quarter"><span><code>pt</code> &mdash; Points: 90pt</span><div class="meter"><div class="fill" style="width: 90pt;"></div></div></div>
+      </div>
+    </section>
+
+    <!-- Section 5 -->
+    <section class="card-section">
+      <h2 class="section-heading">5. Font &amp; Typography Styling</h2>
+      <div class="row">
+        <p class="box quarter font-serif">font-family: "Times New Roman", serif</p>
+        <p class="box quarter font-sans">font-family: Verdana, sans-serif</p>
+        <p class="box quarter font-mono">font-family: "Lucida Console", monospace</p>
+        <p class="box quarter" style="font-size: 13px;">font-size: 13px (fixed)</p>
+        <p class="box quarter" style="font-size: 1.2rem;">font-size: 1.2rem (scaled)</p>
+        <p class="box quarter" style="font-weight: bold;">font-weight: bold (700)</p>
+        <p class="box quarter" style="font-style: italic;">font-style: italic</p>
+        <p class="box quarter" style="font-variant: small-caps;">font-variant: small-caps</p>
+        <p class="box quarter" style="font: italic bold 0.95rem Georgia, serif;">font shorthand property</p>
+        <p class="box three-quarter" style="line-height: 1.85;">
+          <strong>line-height: 1.85</strong> &mdash; Increases vertical spacing between lines inside multi-line text blocks to improve readability.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 6 -->
+    <section class="card-section">
+      <h2 class="section-heading">6. Text Formatting Properties</h2>
+      <div class="row">
+        <p class="box quarter align-center">text-align: center</p>
+        <p class="box quarter align-right">text-align: right</p>
+        <p class="box half align-justify">
+          <strong>text-align: justify</strong> &mdash; Adjusts inter-word spacing so text aligns evenly along both the left and right margins like printed columns.
+        </p>
+        <p class="box quarter" style="text-transform: uppercase;">text-transform: uppercase</p>
+        <p class="box quarter" style="text-decoration: underline;">text-decoration: underline</p>
+        <p class="box quarter" style="text-decoration: line-through;">text-decoration: line-through</p>
+        <p class="box quarter" style="text-decoration: overline;">text-decoration: overline</p>
+        <p class="box quarter" style="letter-spacing: 3px;">letter-spacing: 3px</p>
+        <p class="box quarter" style="word-spacing: 10px;">word-spacing: 10px</p>
+        <p class="box quarter" style="text-indent: 25px;">text-indent: 25px shifts first line.</p>
+        <p class="box quarter" style="text-shadow: 1px 1px 3px #777; font-weight: bold;">text-shadow: 1px 1px 3px</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    Prepared by Akshit Bansal | Roll No: 2610990746 | Group: G15
+  </footer>
+</body>
+</html>
